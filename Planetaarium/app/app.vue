@@ -6,15 +6,15 @@ const route = useRoute()
 const items = computed<NavigationMenuItem[]>(() => [
   {
     label: 'Programmid',
-    to: '/docs/getting-started',
-    active: route.path.startsWith('/docs/getting-started')
+    to: '/programmid',
+    active: route.path.startsWith('/programmid')
   },
   {
     label: 'Kontakt',
-    to: '/docs/components',
-    active: route.path.startsWith('/docs/components')
+    to: '/kontakt',
+    active: route.path.startsWith('/kontakt')
   },
-])
+]);
 </script>
 <template>
   <UApp>
@@ -35,7 +35,8 @@ const items = computed<NavigationMenuItem[]>(() => [
       </template>
     </UHeader>
 
-
+    <NuxtRouteAnnouncer />
+    <NuxtPage />
 
     <UFooter>
 
