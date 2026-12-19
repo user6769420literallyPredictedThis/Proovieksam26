@@ -30,7 +30,7 @@ const columnVisibility = ref({
     </template>
   </UPageHero>
 
-  <UContainer class="mt-16 flex flex-col gap-10 md:mt-24">
+  <UContainer class="mt-16 flex flex-col gap-10 md:mt-24 md:mb-24">
 
     <h1 class="text-center text-3xl font-bold md:text-4xl">Uued programmid</h1>
 
