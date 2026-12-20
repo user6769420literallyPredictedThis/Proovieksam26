@@ -61,7 +61,6 @@ async function onSubmit(event: FormSubmitEvent<State>) {
     <h1 class="text-center text-3xl font-bold md:text-4xl">Seansile pileti ost</h1>
 
     <div class="mx-auto w-full max-w-5xl px-4 py-10">
-      <template>
         <div class="flex flex-col overflow-hidden rounded-2xl bg-[#182974] text-white md:flex-row">
           <NuxtImg src="/big_dipper.png" alt="Päikesesüsteem"
             class="h-48 w-full shrink-0 object-cover md:h-auto md:w-2/5" />
@@ -72,7 +71,6 @@ async function onSubmit(event: FormSubmitEvent<State>) {
               põnevad legendid muudavad selle elamuse meeldejäävaks nii väikestele kui ka suurtele unistajatele.</p>
           </div>
         </div>
-      </template>
 
       <div class="mt-6 rounded-3xl bg-[#182974] p-6 text-white md:p-10">
         <div class="mx-auto w-full max-w-md">

@@ -34,7 +34,6 @@ const columnVisibility = ref({
 
     <h1 class="text-center text-3xl font-bold md:text-4xl">Uued programmid</h1>
 
-    <template>
       <div class="flex flex-col overflow-hidden rounded-2xl bg-[#182974] text-white md:flex-row">
         <NuxtImg src="/solar_system.webp" alt="Päikesesüsteem"
           class="h-48 w-full shrink-0 object-cover md:h-auto md:w-2/5" />
@@ -48,9 +47,7 @@ const columnVisibility = ref({
           <UButton label="Loe lisaks" to="/programmid" />
         </div>
       </div>
-    </template>
 
-    <template>
       <div class="flex flex-col overflow-hidden rounded-2xl bg-[#182974] text-white md:flex-row">
         <NuxtImg src="/spacetime_curvature.webp" alt="Aegruumi kõverus"
           class="h-48 w-full shrink-0 object-cover md:h-auto md:w-2/5" />
@@ -62,7 +59,6 @@ const columnVisibility = ref({
           <UButton label="Loe lisaks" to="/programmid" />
         </div>
       </div>
-    </template>
 
     <h1 class="text-center text-3xl font-bold md:text-4xl">Ajakava</h1>
 
