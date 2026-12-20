@@ -1,6 +1,6 @@
 <template>
   <UContainer class="mt-16 flex flex-col gap-10 md:mt-24 md:mb-24">
-    <h1 class="text-center text-3xl font-bold md:text-4xl">Teekond tundmatusse: Päikesesüsteemi saladused</h1>
+    <h1 class="text-center text-3xl font-bold md:text-4xl">Mustade aukude müsteerium: reis universumi sügavustesse</h1>
 
     <CarouselCard class="mx-auto max-w-3xl" :images="[
       '/spacetime_curvature.webp',
