@@ -8,3 +8,13 @@
 :root {
   --ui-primary: #FF6F4B;
 }
+
+@layer components {
+  @media (prefers-reduced-motion: no-preference) {
+    @keyframes hero-zoom {
+      from { transform: scale(1); }
+      to { transform: scale(1.12); }
+    }
+    .hero-bg { animation: hero-zoom 20s ease-in-out infinite alternate; }
+  }
+}
