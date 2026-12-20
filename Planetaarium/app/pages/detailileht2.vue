@@ -15,7 +15,7 @@
       <a href="https://mail.google.com/mail/?view=cm&fs=1&to=linnaplanetaarium@tallinn.ee" target="_blank"
         rel="noopener noreferrer" class="underline hover:text-[#ff6b35]">
         linnaplanetaarium@tallinn.ee
-      </a> või meie <a href="/kontakt" class="underline hover:text-[#ff6b35]">kontaklehe</a> kaudu.
+      </a> või meie <a href="/kontakt" class="underline hover:text-[#ff6b35]">kontaktlehe</a> kaudu.
     </p>
 
   </UContainer>
